@@ -1,0 +1,3 @@
+# Phase 0 — Historical retrospective archive
+Status: awaiting source collection. No historical event is asserted here.
+For each event preserve original date (or unknown), reconstruction date, source locator, participants, original artifacts, missing evidence, conflicting accounts and retrospective interpretation. Distinguish contemporaneous evidence from recollection. Do not backdate commits or reconstruct dialogue as quotations. Private evidence remains private; publish only authorized redacted summaries. Historical entries use HACS-P0 identifiers.
