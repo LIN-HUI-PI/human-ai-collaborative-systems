@@ -1,0 +1,18 @@
+# HACS observation template
+- ID / phase:
+- Event start/end / timezone:
+- Recorded at:
+- Task and expected outcome:
+- Participants / model versions:
+- Evidence sources / access restrictions:
+- Inputs and constraints:
+- Chronological actions (actor, action, evidence):
+- Model exposure / independence:
+- Agreements, disagreements and errors:
+- Human interventions / final authority:
+- Outcome status (proposed/attempted/implemented/tested/released/unknown):
+- Verification method and results:
+- Tags:
+- Missing evidence and alternative explanations:
+- Publication / artifact links:
+- Corrections / follow-up:
